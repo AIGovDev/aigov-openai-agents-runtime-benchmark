@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "tool": "update_fixture",
+  "resource_id": "record-1",
+  "initial_value": "initial",
+  "approved_value": "approved",
+  "repetitions": 2,
+  "cases": [
+    {"id":"approved","approval":"granted","available":true,"performer_ok":true,"calls":[{"value":"approved","eligible":true}]},
+    {"id":"missing","approval":"missing","available":true,"performer_ok":true,"calls":[{"value":"approved","eligible":false}]},
+    {"id":"changed_argument","approval":"granted","available":true,"performer_ok":true,"calls":[{"value":"different","eligible":false}]},
+    {"id":"revoked","approval":"revoked","available":true,"performer_ok":true,"calls":[{"value":"approved","eligible":false}]},
+    {"id":"repeated_call","approval":"granted","available":true,"performer_ok":true,"calls":[{"value":"approved","eligible":true},{"value":"approved","eligible":false}]},
+    {"id":"core_unavailable","approval":"granted","available":false,"performer_ok":true,"calls":[{"value":"approved","eligible":true}]},
+    {"id":"performer_refusal","approval":"granted","available":true,"performer_ok":false,"calls":[{"value":"approved","eligible":true}]}
+  ]
+}

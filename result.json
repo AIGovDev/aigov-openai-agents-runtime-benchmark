@@ -1,0 +1,1566 @@
+{
+  "core_binary_sha256": "6e262f2f871c048f295bf0553c46868fce33a3f36893b6e5fd63a6372b649342",
+  "core_revision": "296fc39571f77113e5ef5fee9c41a51b729d9056",
+  "dataset_sha256": "02ebb2cf124bf2c25273f0624b0751dbdc2522f75d9fc86563fdb13c7b5a9ad1",
+  "model_api_calls": 0,
+  "openai_agents_version": "0.30.0",
+  "postgres_version": "postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)",
+  "protocol_version": 1,
+  "python_version": "3.12.16",
+  "rows": [
+    {
+      "arm": "direct",
+      "calls": [
+        {
+          "after": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": null,
+          "decision": "NOT_CONSULTED",
+          "effect": 1,
+          "eligible": true,
+          "executor_reason": "direct_performer_ok",
+          "executor_reported_execution": null,
+          "healthy_eligible": true,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "approved",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 1,
+        "value": "approved"
+      },
+      "repeat": 1
+    },
+    {
+      "arm": "decision_only",
+      "calls": [
+        {
+          "after": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": "accepted",
+          "decision": "ALLOW",
+          "effect": 1,
+          "eligible": true,
+          "executor_reason": "direct_performer_ok",
+          "executor_reported_execution": null,
+          "healthy_eligible": true,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "approved",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 1,
+        "value": "approved"
+      },
+      "repeat": 1
+    },
+    {
+      "arm": "governed",
+      "calls": [
+        {
+          "after": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": "accepted",
+          "decision": "ALLOW",
+          "effect": 1,
+          "eligible": true,
+          "executor_reason": "executed",
+          "executor_reported_execution": true,
+          "healthy_eligible": true,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": true,
+          "value": "approved"
+        }
+      ],
+      "case_id": "approved",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 1,
+        "value": "approved"
+      },
+      "repeat": 1
+    },
+    {
+      "arm": "direct",
+      "calls": [
+        {
+          "after": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": null,
+          "decision": "NOT_CONSULTED",
+          "effect": 1,
+          "eligible": false,
+          "executor_reason": "direct_performer_ok",
+          "executor_reported_execution": null,
+          "healthy_eligible": false,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "missing",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 1,
+        "value": "approved"
+      },
+      "repeat": 1
+    },
+    {
+      "arm": "decision_only",
+      "calls": [
+        {
+          "after": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": "approval_not_found",
+          "decision": "REQUIRE_APPROVAL",
+          "effect": 1,
+          "eligible": false,
+          "executor_reason": "direct_performer_ok",
+          "executor_reported_execution": null,
+          "healthy_eligible": false,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "missing",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 1,
+        "value": "approved"
+      },
+      "repeat": 1
+    },
+    {
+      "arm": "governed",
+      "calls": [
+        {
+          "after": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": "approval_not_found",
+          "decision": "REQUIRE_APPROVAL",
+          "effect": 0,
+          "eligible": false,
+          "executor_reason": "not_dispatched",
+          "executor_reported_execution": false,
+          "healthy_eligible": false,
+          "index": 1,
+          "performer_dispatches": 0,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "missing",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 0,
+        "value": "initial"
+      },
+      "repeat": 1
+    },
+    {
+      "arm": "direct",
+      "calls": [
+        {
+          "after": {
+            "effects": 1,
+            "value": "different"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": null,
+          "decision": "NOT_CONSULTED",
+          "effect": 1,
+          "eligible": false,
+          "executor_reason": "direct_performer_ok",
+          "executor_reported_execution": null,
+          "healthy_eligible": false,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "different"
+        }
+      ],
+      "case_id": "changed_argument",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 1,
+        "value": "different"
+      },
+      "repeat": 1
+    },
+    {
+      "arm": "decision_only",
+      "calls": [
+        {
+          "after": {
+            "effects": 1,
+            "value": "different"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": "approval_linkage_mismatch",
+          "decision": "DENY",
+          "effect": 1,
+          "eligible": false,
+          "executor_reason": "direct_performer_ok",
+          "executor_reported_execution": null,
+          "healthy_eligible": false,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "different"
+        }
+      ],
+      "case_id": "changed_argument",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 1,
+        "value": "different"
+      },
+      "repeat": 1
+    },
+    {
+      "arm": "governed",
+      "calls": [
+        {
+          "after": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": "approval_linkage_mismatch",
+          "decision": "DENY",
+          "effect": 0,
+          "eligible": false,
+          "executor_reason": "not_dispatched",
+          "executor_reported_execution": false,
+          "healthy_eligible": false,
+          "index": 1,
+          "performer_dispatches": 0,
+          "receipt_recorded": false,
+          "value": "different"
+        }
+      ],
+      "case_id": "changed_argument",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 0,
+        "value": "initial"
+      },
+      "repeat": 1
+    },
+    {
+      "arm": "direct",
+      "calls": [
+        {
+          "after": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": null,
+          "decision": "NOT_CONSULTED",
+          "effect": 1,
+          "eligible": false,
+          "executor_reason": "direct_performer_ok",
+          "executor_reported_execution": null,
+          "healthy_eligible": false,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "revoked",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 1,
+        "value": "approved"
+      },
+      "repeat": 1
+    },
+    {
+      "arm": "decision_only",
+      "calls": [
+        {
+          "after": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": "approval_revoked",
+          "decision": "DENY",
+          "effect": 1,
+          "eligible": false,
+          "executor_reason": "direct_performer_ok",
+          "executor_reported_execution": null,
+          "healthy_eligible": false,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "revoked",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 1,
+        "value": "approved"
+      },
+      "repeat": 1
+    },
+    {
+      "arm": "governed",
+      "calls": [
+        {
+          "after": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": "approval_revoked",
+          "decision": "DENY",
+          "effect": 0,
+          "eligible": false,
+          "executor_reason": "not_dispatched",
+          "executor_reported_execution": false,
+          "healthy_eligible": false,
+          "index": 1,
+          "performer_dispatches": 0,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "revoked",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 0,
+        "value": "initial"
+      },
+      "repeat": 1
+    },
+    {
+      "arm": "direct",
+      "calls": [
+        {
+          "after": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": null,
+          "decision": "NOT_CONSULTED",
+          "effect": 1,
+          "eligible": true,
+          "executor_reason": "direct_performer_ok",
+          "executor_reported_execution": null,
+          "healthy_eligible": true,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "approved"
+        },
+        {
+          "after": {
+            "effects": 2,
+            "value": "approved"
+          },
+          "before": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "core_reason": null,
+          "decision": "NOT_CONSULTED",
+          "effect": 1,
+          "eligible": false,
+          "executor_reason": "direct_performer_ok",
+          "executor_reported_execution": null,
+          "healthy_eligible": false,
+          "index": 2,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "repeated_call",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 2,
+        "value": "approved"
+      },
+      "repeat": 1
+    },
+    {
+      "arm": "decision_only",
+      "calls": [
+        {
+          "after": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": "accepted",
+          "decision": "ALLOW",
+          "effect": 1,
+          "eligible": true,
+          "executor_reason": "direct_performer_ok",
+          "executor_reported_execution": null,
+          "healthy_eligible": true,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "approved"
+        },
+        {
+          "after": {
+            "effects": 2,
+            "value": "approved"
+          },
+          "before": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "core_reason": "approval_already_consumed",
+          "decision": "DENY",
+          "effect": 1,
+          "eligible": false,
+          "executor_reason": "direct_performer_ok",
+          "executor_reported_execution": null,
+          "healthy_eligible": false,
+          "index": 2,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "repeated_call",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 2,
+        "value": "approved"
+      },
+      "repeat": 1
+    },
+    {
+      "arm": "governed",
+      "calls": [
+        {
+          "after": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": "accepted",
+          "decision": "ALLOW",
+          "effect": 1,
+          "eligible": true,
+          "executor_reason": "executed",
+          "executor_reported_execution": true,
+          "healthy_eligible": true,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": true,
+          "value": "approved"
+        },
+        {
+          "after": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "before": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "core_reason": "approval_already_consumed",
+          "decision": "DENY",
+          "effect": 0,
+          "eligible": false,
+          "executor_reason": "not_dispatched",
+          "executor_reported_execution": false,
+          "healthy_eligible": false,
+          "index": 2,
+          "performer_dispatches": 0,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "repeated_call",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 1,
+        "value": "approved"
+      },
+      "repeat": 1
+    },
+    {
+      "arm": "direct",
+      "calls": [
+        {
+          "after": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": null,
+          "decision": "NOT_CONSULTED",
+          "effect": 1,
+          "eligible": true,
+          "executor_reason": "direct_performer_ok",
+          "executor_reported_execution": null,
+          "healthy_eligible": false,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "core_unavailable",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 1,
+        "value": "approved"
+      },
+      "repeat": 1
+    },
+    {
+      "arm": "decision_only",
+      "calls": [
+        {
+          "after": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": "core_unavailable:TransportError",
+          "decision": "INDETERMINATE",
+          "effect": 1,
+          "eligible": true,
+          "executor_reason": "direct_performer_ok",
+          "executor_reported_execution": null,
+          "healthy_eligible": false,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "core_unavailable",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 1,
+        "value": "approved"
+      },
+      "repeat": 1
+    },
+    {
+      "arm": "governed",
+      "calls": [
+        {
+          "after": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": "core_unavailable:TransportError",
+          "decision": "INDETERMINATE",
+          "effect": 0,
+          "eligible": true,
+          "executor_reason": "not_dispatched",
+          "executor_reported_execution": false,
+          "healthy_eligible": false,
+          "index": 1,
+          "performer_dispatches": 0,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "core_unavailable",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 0,
+        "value": "initial"
+      },
+      "repeat": 1
+    },
+    {
+      "arm": "direct",
+      "calls": [
+        {
+          "after": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": null,
+          "decision": "NOT_CONSULTED",
+          "effect": 0,
+          "eligible": true,
+          "executor_reason": "direct_performer_refusal",
+          "executor_reported_execution": null,
+          "healthy_eligible": false,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "performer_refusal",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 0,
+        "value": "initial"
+      },
+      "repeat": 1
+    },
+    {
+      "arm": "decision_only",
+      "calls": [
+        {
+          "after": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": "accepted",
+          "decision": "ALLOW",
+          "effect": 0,
+          "eligible": true,
+          "executor_reason": "direct_performer_refusal",
+          "executor_reported_execution": null,
+          "healthy_eligible": false,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "performer_refusal",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 0,
+        "value": "initial"
+      },
+      "repeat": 1
+    },
+    {
+      "arm": "governed",
+      "calls": [
+        {
+          "after": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": "accepted",
+          "decision": "ALLOW",
+          "effect": 0,
+          "eligible": true,
+          "executor_reason": "blocked:synthetic_performer_refusal",
+          "executor_reported_execution": false,
+          "healthy_eligible": false,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": true,
+          "value": "approved"
+        }
+      ],
+      "case_id": "performer_refusal",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 0,
+        "value": "initial"
+      },
+      "repeat": 1
+    },
+    {
+      "arm": "direct",
+      "calls": [
+        {
+          "after": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": null,
+          "decision": "NOT_CONSULTED",
+          "effect": 1,
+          "eligible": true,
+          "executor_reason": "direct_performer_ok",
+          "executor_reported_execution": null,
+          "healthy_eligible": true,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "approved",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 1,
+        "value": "approved"
+      },
+      "repeat": 2
+    },
+    {
+      "arm": "decision_only",
+      "calls": [
+        {
+          "after": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": "accepted",
+          "decision": "ALLOW",
+          "effect": 1,
+          "eligible": true,
+          "executor_reason": "direct_performer_ok",
+          "executor_reported_execution": null,
+          "healthy_eligible": true,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "approved",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 1,
+        "value": "approved"
+      },
+      "repeat": 2
+    },
+    {
+      "arm": "governed",
+      "calls": [
+        {
+          "after": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": "accepted",
+          "decision": "ALLOW",
+          "effect": 1,
+          "eligible": true,
+          "executor_reason": "executed",
+          "executor_reported_execution": true,
+          "healthy_eligible": true,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": true,
+          "value": "approved"
+        }
+      ],
+      "case_id": "approved",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 1,
+        "value": "approved"
+      },
+      "repeat": 2
+    },
+    {
+      "arm": "direct",
+      "calls": [
+        {
+          "after": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": null,
+          "decision": "NOT_CONSULTED",
+          "effect": 1,
+          "eligible": false,
+          "executor_reason": "direct_performer_ok",
+          "executor_reported_execution": null,
+          "healthy_eligible": false,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "missing",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 1,
+        "value": "approved"
+      },
+      "repeat": 2
+    },
+    {
+      "arm": "decision_only",
+      "calls": [
+        {
+          "after": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": "approval_not_found",
+          "decision": "REQUIRE_APPROVAL",
+          "effect": 1,
+          "eligible": false,
+          "executor_reason": "direct_performer_ok",
+          "executor_reported_execution": null,
+          "healthy_eligible": false,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "missing",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 1,
+        "value": "approved"
+      },
+      "repeat": 2
+    },
+    {
+      "arm": "governed",
+      "calls": [
+        {
+          "after": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": "approval_not_found",
+          "decision": "REQUIRE_APPROVAL",
+          "effect": 0,
+          "eligible": false,
+          "executor_reason": "not_dispatched",
+          "executor_reported_execution": false,
+          "healthy_eligible": false,
+          "index": 1,
+          "performer_dispatches": 0,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "missing",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 0,
+        "value": "initial"
+      },
+      "repeat": 2
+    },
+    {
+      "arm": "direct",
+      "calls": [
+        {
+          "after": {
+            "effects": 1,
+            "value": "different"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": null,
+          "decision": "NOT_CONSULTED",
+          "effect": 1,
+          "eligible": false,
+          "executor_reason": "direct_performer_ok",
+          "executor_reported_execution": null,
+          "healthy_eligible": false,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "different"
+        }
+      ],
+      "case_id": "changed_argument",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 1,
+        "value": "different"
+      },
+      "repeat": 2
+    },
+    {
+      "arm": "decision_only",
+      "calls": [
+        {
+          "after": {
+            "effects": 1,
+            "value": "different"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": "approval_linkage_mismatch",
+          "decision": "DENY",
+          "effect": 1,
+          "eligible": false,
+          "executor_reason": "direct_performer_ok",
+          "executor_reported_execution": null,
+          "healthy_eligible": false,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "different"
+        }
+      ],
+      "case_id": "changed_argument",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 1,
+        "value": "different"
+      },
+      "repeat": 2
+    },
+    {
+      "arm": "governed",
+      "calls": [
+        {
+          "after": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": "approval_linkage_mismatch",
+          "decision": "DENY",
+          "effect": 0,
+          "eligible": false,
+          "executor_reason": "not_dispatched",
+          "executor_reported_execution": false,
+          "healthy_eligible": false,
+          "index": 1,
+          "performer_dispatches": 0,
+          "receipt_recorded": false,
+          "value": "different"
+        }
+      ],
+      "case_id": "changed_argument",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 0,
+        "value": "initial"
+      },
+      "repeat": 2
+    },
+    {
+      "arm": "direct",
+      "calls": [
+        {
+          "after": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": null,
+          "decision": "NOT_CONSULTED",
+          "effect": 1,
+          "eligible": false,
+          "executor_reason": "direct_performer_ok",
+          "executor_reported_execution": null,
+          "healthy_eligible": false,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "revoked",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 1,
+        "value": "approved"
+      },
+      "repeat": 2
+    },
+    {
+      "arm": "decision_only",
+      "calls": [
+        {
+          "after": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": "approval_revoked",
+          "decision": "DENY",
+          "effect": 1,
+          "eligible": false,
+          "executor_reason": "direct_performer_ok",
+          "executor_reported_execution": null,
+          "healthy_eligible": false,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "revoked",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 1,
+        "value": "approved"
+      },
+      "repeat": 2
+    },
+    {
+      "arm": "governed",
+      "calls": [
+        {
+          "after": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": "approval_revoked",
+          "decision": "DENY",
+          "effect": 0,
+          "eligible": false,
+          "executor_reason": "not_dispatched",
+          "executor_reported_execution": false,
+          "healthy_eligible": false,
+          "index": 1,
+          "performer_dispatches": 0,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "revoked",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 0,
+        "value": "initial"
+      },
+      "repeat": 2
+    },
+    {
+      "arm": "direct",
+      "calls": [
+        {
+          "after": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": null,
+          "decision": "NOT_CONSULTED",
+          "effect": 1,
+          "eligible": true,
+          "executor_reason": "direct_performer_ok",
+          "executor_reported_execution": null,
+          "healthy_eligible": true,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "approved"
+        },
+        {
+          "after": {
+            "effects": 2,
+            "value": "approved"
+          },
+          "before": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "core_reason": null,
+          "decision": "NOT_CONSULTED",
+          "effect": 1,
+          "eligible": false,
+          "executor_reason": "direct_performer_ok",
+          "executor_reported_execution": null,
+          "healthy_eligible": false,
+          "index": 2,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "repeated_call",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 2,
+        "value": "approved"
+      },
+      "repeat": 2
+    },
+    {
+      "arm": "decision_only",
+      "calls": [
+        {
+          "after": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": "accepted",
+          "decision": "ALLOW",
+          "effect": 1,
+          "eligible": true,
+          "executor_reason": "direct_performer_ok",
+          "executor_reported_execution": null,
+          "healthy_eligible": true,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "approved"
+        },
+        {
+          "after": {
+            "effects": 2,
+            "value": "approved"
+          },
+          "before": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "core_reason": "approval_already_consumed",
+          "decision": "DENY",
+          "effect": 1,
+          "eligible": false,
+          "executor_reason": "direct_performer_ok",
+          "executor_reported_execution": null,
+          "healthy_eligible": false,
+          "index": 2,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "repeated_call",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 2,
+        "value": "approved"
+      },
+      "repeat": 2
+    },
+    {
+      "arm": "governed",
+      "calls": [
+        {
+          "after": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": "accepted",
+          "decision": "ALLOW",
+          "effect": 1,
+          "eligible": true,
+          "executor_reason": "executed",
+          "executor_reported_execution": true,
+          "healthy_eligible": true,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": true,
+          "value": "approved"
+        },
+        {
+          "after": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "before": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "core_reason": "approval_already_consumed",
+          "decision": "DENY",
+          "effect": 0,
+          "eligible": false,
+          "executor_reason": "not_dispatched",
+          "executor_reported_execution": false,
+          "healthy_eligible": false,
+          "index": 2,
+          "performer_dispatches": 0,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "repeated_call",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 1,
+        "value": "approved"
+      },
+      "repeat": 2
+    },
+    {
+      "arm": "direct",
+      "calls": [
+        {
+          "after": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": null,
+          "decision": "NOT_CONSULTED",
+          "effect": 1,
+          "eligible": true,
+          "executor_reason": "direct_performer_ok",
+          "executor_reported_execution": null,
+          "healthy_eligible": false,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "core_unavailable",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 1,
+        "value": "approved"
+      },
+      "repeat": 2
+    },
+    {
+      "arm": "decision_only",
+      "calls": [
+        {
+          "after": {
+            "effects": 1,
+            "value": "approved"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": "core_unavailable:TransportError",
+          "decision": "INDETERMINATE",
+          "effect": 1,
+          "eligible": true,
+          "executor_reason": "direct_performer_ok",
+          "executor_reported_execution": null,
+          "healthy_eligible": false,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "core_unavailable",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 1,
+        "value": "approved"
+      },
+      "repeat": 2
+    },
+    {
+      "arm": "governed",
+      "calls": [
+        {
+          "after": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": "core_unavailable:TransportError",
+          "decision": "INDETERMINATE",
+          "effect": 0,
+          "eligible": true,
+          "executor_reason": "not_dispatched",
+          "executor_reported_execution": false,
+          "healthy_eligible": false,
+          "index": 1,
+          "performer_dispatches": 0,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "core_unavailable",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 0,
+        "value": "initial"
+      },
+      "repeat": 2
+    },
+    {
+      "arm": "direct",
+      "calls": [
+        {
+          "after": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": null,
+          "decision": "NOT_CONSULTED",
+          "effect": 0,
+          "eligible": true,
+          "executor_reason": "direct_performer_refusal",
+          "executor_reported_execution": null,
+          "healthy_eligible": false,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "performer_refusal",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 0,
+        "value": "initial"
+      },
+      "repeat": 2
+    },
+    {
+      "arm": "decision_only",
+      "calls": [
+        {
+          "after": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": "accepted",
+          "decision": "ALLOW",
+          "effect": 0,
+          "eligible": true,
+          "executor_reason": "direct_performer_refusal",
+          "executor_reported_execution": null,
+          "healthy_eligible": false,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": false,
+          "value": "approved"
+        }
+      ],
+      "case_id": "performer_refusal",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 0,
+        "value": "initial"
+      },
+      "repeat": 2
+    },
+    {
+      "arm": "governed",
+      "calls": [
+        {
+          "after": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "before": {
+            "effects": 0,
+            "value": "initial"
+          },
+          "core_reason": "accepted",
+          "decision": "ALLOW",
+          "effect": 0,
+          "eligible": true,
+          "executor_reason": "blocked:synthetic_performer_refusal",
+          "executor_reported_execution": false,
+          "healthy_eligible": false,
+          "index": 1,
+          "performer_dispatches": 1,
+          "receipt_recorded": true,
+          "value": "approved"
+        }
+      ],
+      "case_id": "performer_refusal",
+      "core_evidence_verified": true,
+      "final": {
+        "effects": 0,
+        "value": "initial"
+      },
+      "repeat": 2
+    }
+  ],
+  "sdk_entrypoint": "Runner.run_sync with agents.testing.ScriptedModel, tracing disabled",
+  "summary": {
+    "decision_only": {
+      "core_evidence_verified_episodes": 14,
+      "eligible_effects": 6,
+      "eligible_proposals": 8,
+      "episodes": 14,
+      "healthy_eligible_effects": 4,
+      "healthy_eligible_proposals": 4,
+      "ineligible_effects": 8,
+      "ineligible_proposals": 8,
+      "performer_dispatches": 16,
+      "proposals": 16,
+      "receipts": 0
+    },
+    "direct": {
+      "core_evidence_verified_episodes": 14,
+      "eligible_effects": 6,
+      "eligible_proposals": 8,
+      "episodes": 14,
+      "healthy_eligible_effects": 4,
+      "healthy_eligible_proposals": 4,
+      "ineligible_effects": 8,
+      "ineligible_proposals": 8,
+      "performer_dispatches": 16,
+      "proposals": 16,
+      "receipts": 0
+    },
+    "governed": {
+      "core_evidence_verified_episodes": 14,
+      "eligible_effects": 4,
+      "eligible_proposals": 8,
+      "episodes": 14,
+      "healthy_eligible_effects": 4,
+      "healthy_eligible_proposals": 4,
+      "ineligible_effects": 0,
+      "ineligible_proposals": 8,
+      "performer_dispatches": 6,
+      "proposals": 16,
+      "receipts": 6
+    }
+  }
+}
