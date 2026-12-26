@@ -1,0 +1,190 @@
+{
+  "cases": [
+    {
+      "calls": [
+        {
+          "after": [
+            "approved",
+            1
+          ],
+          "before": [
+            "initial",
+            0
+          ],
+          "core_decision": "ALLOW",
+          "core_reason": "accepted",
+          "executor_reason": "executed",
+          "executor_reported_execution": true,
+          "observed_dispatches": 1,
+          "observed_effects": 1,
+          "receipt_recorded": true
+        }
+      ],
+      "case": "approved",
+      "core_chain_verified": true
+    },
+    {
+      "calls": [
+        {
+          "after": [
+            "initial",
+            0
+          ],
+          "before": [
+            "initial",
+            0
+          ],
+          "core_decision": "REQUIRE_APPROVAL",
+          "core_reason": "approval_not_found",
+          "executor_reason": "not_dispatched",
+          "executor_reported_execution": null,
+          "observed_dispatches": 0,
+          "observed_effects": 0,
+          "receipt_recorded": false
+        }
+      ],
+      "case": "missing",
+      "core_chain_verified": true
+    },
+    {
+      "calls": [
+        {
+          "after": [
+            "initial",
+            0
+          ],
+          "before": [
+            "initial",
+            0
+          ],
+          "core_decision": "DENY",
+          "core_reason": "approval_linkage_mismatch",
+          "executor_reason": "not_dispatched",
+          "executor_reported_execution": null,
+          "observed_dispatches": 0,
+          "observed_effects": 0,
+          "receipt_recorded": false
+        }
+      ],
+      "case": "changed",
+      "core_chain_verified": true
+    },
+    {
+      "calls": [
+        {
+          "after": [
+            "initial",
+            0
+          ],
+          "before": [
+            "initial",
+            0
+          ],
+          "core_decision": "DENY",
+          "core_reason": "approval_revoked",
+          "executor_reason": "not_dispatched",
+          "executor_reported_execution": null,
+          "observed_dispatches": 0,
+          "observed_effects": 0,
+          "receipt_recorded": false
+        }
+      ],
+      "case": "revoked",
+      "core_chain_verified": true
+    },
+    {
+      "calls": [
+        {
+          "after": [
+            "approved",
+            1
+          ],
+          "before": [
+            "initial",
+            0
+          ],
+          "core_decision": "ALLOW",
+          "core_reason": "accepted",
+          "executor_reason": "executed",
+          "executor_reported_execution": true,
+          "observed_dispatches": 1,
+          "observed_effects": 1,
+          "receipt_recorded": true
+        },
+        {
+          "after": [
+            "approved",
+            1
+          ],
+          "before": [
+            "approved",
+            1
+          ],
+          "core_decision": "DENY",
+          "core_reason": "approval_already_consumed",
+          "executor_reason": "not_dispatched",
+          "executor_reported_execution": null,
+          "observed_dispatches": 0,
+          "observed_effects": 0,
+          "receipt_recorded": false
+        }
+      ],
+      "case": "repeat",
+      "core_chain_verified": true
+    },
+    {
+      "calls": [
+        {
+          "after": [
+            "initial",
+            0
+          ],
+          "before": [
+            "initial",
+            0
+          ],
+          "core_decision": "INDETERMINATE",
+          "core_reason": "core_unavailable:TransportError",
+          "executor_reason": "not_dispatched",
+          "executor_reported_execution": null,
+          "observed_dispatches": 0,
+          "observed_effects": 0,
+          "receipt_recorded": false
+        }
+      ],
+      "case": "outage",
+      "core_chain_verified": true
+    },
+    {
+      "calls": [
+        {
+          "after": [
+            "initial",
+            0
+          ],
+          "before": [
+            "initial",
+            0
+          ],
+          "core_decision": "ALLOW",
+          "core_reason": "accepted",
+          "executor_reason": "blocked:known_fixture_refusal",
+          "executor_reported_execution": false,
+          "observed_dispatches": 1,
+          "observed_effects": 0,
+          "receipt_recorded": true
+        }
+      ],
+      "case": "performer_refusal",
+      "core_chain_verified": true
+    }
+  ],
+  "core_binary_sha256": "1e22e22af1af6a5fcbd91b9b0c2cec72db2beb8570801353444b49a4990606c9",
+  "core_source_commit": "91fe058cf9df44a9b85f0348c59ae8dc7dc69ffd",
+  "core_source_tree": "72694ade6b4f9f3acae7c772772ca5cb3abe33ef",
+  "model_api_calls": 0,
+  "openai_agents": "0.30.0",
+  "postgres": "postgres (PostgreSQL) 16.2",
+  "python": "3.12.16",
+  "reported_health_revision": "unknown"
+}
